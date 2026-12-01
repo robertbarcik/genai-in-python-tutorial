@@ -19,7 +19,7 @@ The advanced modules (3 to 10) go from the simplest concepts to the toughest: ap
 | 7 | [Fine-Tuning](7_fine-tuning/7_fine-tuning.ipynb) | What LoRA changes inside a model (shown with numpy), behaviour vs knowledge, what it costs on OpenAI, hosted and on your own GPU, and why you will rarely need it. CPU only, no API key |
 | 8 | [Built-in Tools](8_tools/8_tools.ipynb) | Web search, code interpreter, file search (hosted RAG), image generation, remote MCP, combining tools |
 | 9 | [Function Calling](9_function_calling/9_function_calling.ipynb) | The two-sided flow, the loop that runs your functions and hands results back, `tool_choice` |
-| 9b | [Decision Models](9b_decision_models/9b_decision_models.ipynb) | A third thing a model can do, decide: the Decisions API (yes/no, choice, score with probabilities), thresholds, a decision model as the gate next to function calling, the speed and price comparison |
+| 9b | [Decision Models](9b_decision_models/9b_decision_models.ipynb) | A third thing a model can do, decide: the Decisions API (yes/no, choice, score with probabilities), thresholds, a decision model as the gate next to function calling, yes/no questions about a photo and what a photo costs, the speed and price comparison |
 | 10 | [Hugging Face](10_hugging_face/10_hugging_face.ipynb) | Running open-source models locally with `transformers`. **Needs a GPU, Colab T4** |
 
 ## How to Run
