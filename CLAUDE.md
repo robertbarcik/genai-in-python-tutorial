@@ -1,8 +1,8 @@
 # genai-in-python-tutorial — GenAI in Python
 
 Public student repo of the Skillmea course "Generatívna AI v Pythone" (registry slug
-`genai-in-python`, mapping key `genai-in-python`). The whole repo syncs to the Courses drive
-folder `3. GenAI in Python (SYNCED)/course_materials (shared)` via `drive-push` (root files:
+`genai-in-python`, mapping key `genai-in-python`). The repo root syncs to the Courses drive
+folder `3. GenAI in Python (SYNCED)/course_materials (shared)/EN - English` via `drive-push` (root files:
 the intro deck, the setup docx, `requirements.txt`; one module folder per notebook). Students
 open it from Colab badges or clone it; nothing here may be behind-the-scenes material.
 
@@ -18,6 +18,24 @@ open it from Colab badges or clone it; nothing here may be behind-the-scenes mat
 - `requirements.txt`: one file for the whole course, exact pin for the SDK only.
 - Filming notes, update plans and Skillmea descriptions live in
   `training-ops/filming/genai-in-python/`, never here.
+
+## Translations (Czech, Slovak) and the Drive language folders
+
+Since 2026-12-03 the shared Drive folder holds three language folders, each with the usual
+course structure: `EN - English` (this repo's root, mapping key `genai-in-python`),
+`CZ - Čeština` (`translations/cs/`, key `genai-in-python-cs`) and `SK - Slovenčina`
+(`translations/sk/`, key `genai-in-python-sk`).
+
+- **`translations/<lang>/` is GENERATED. Never edit it by hand.** The translated text lives in
+  `training-ops/translations/genai-in-python/<lang>/tr/` and `build.py --lang <lang>` rebuilds
+  the whole folder (translated notebooks `*_CESTINA.ipynb` / `*_SLOVENCINA.ipynb` with their own
+  Colab badge, plus copies of the deck, setup guide, data and images).
+- Only markdown cells and `#` comments are translated; code, prompts and outputs are identical
+  to the English notebook (the builder rejects anything else).
+- **After any change to an English notebook** (including a re-execution): run `extract.py`,
+  re-translate the changed blocks in both `tr/` folders, `build.py` for `cs` and `sk`,
+  `verify.py`, commit, then drive-push all three keys. A translation that lags behind the
+  English notebook shows students different outputs than the videos.
 
 ## Conventions that hold the course together
 

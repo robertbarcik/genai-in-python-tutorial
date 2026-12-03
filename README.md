@@ -4,6 +4,15 @@ A companion tutorial repo for learning Generative AI development in Python, buil
 
 Default model in every notebook: `gpt-5.6-luna`, the small, cheap model of the current generation (about 0.20 USD per million input tokens, 1.20 USD per million output). The decision-models notebook uses `gpt-6-luna`, because the Decisions API runs only on it. Running a whole notebook costs cents.
 
+## Languages
+
+The notebooks are written in English. The whole course is also available in two translations: the explanations and the code comments are translated, while the code, the prompts and the saved outputs stay exactly as in the English original.
+
+- 🇨🇿 **Čeština:** [`translations/cs/`](translations/cs/)
+- 🇸🇰 **Slovenčina:** [`translations/sk/`](translations/sk/)
+
+Each translated notebook has its own "Open in Colab" badge. The translations were made with AI (Claude) and checked automatically so that only comments changed in the code; where a phrase is unclear, the English original decides.
+
 ## Modules
 
 The advanced modules (3 to 10) go from the simplest concepts to the toughest: app plumbing first, function calling second to last, open-source models last.
