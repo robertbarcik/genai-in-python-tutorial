@@ -27,15 +27,17 @@ course structure: `EN - English` (this repo's root, mapping key `genai-in-python
 (`translations/sk/`, key `genai-in-python-sk`).
 
 - **`translations/<lang>/` is GENERATED. Never edit it by hand.** The translated text lives in
-  `training-ops/translations/genai-in-python/<lang>/tr/` and `build.py --lang <lang>` rebuilds
+  `training-ops/translations/genai-in-python/<lang>/tr/` and `training-ops/translations/nbtr.py build genai-in-python <lang>` rebuilds
   the whole folder (translated notebooks `*_CESTINA.ipynb` / `*_SLOVENCINA.ipynb` with their own
   Colab badge, plus copies of the deck, setup guide, data and images).
 - Only markdown cells and `#` comments are translated; code, prompts and outputs are identical
   to the English notebook (the builder rejects anything else).
-- **After any change to an English notebook** (including a re-execution): run `extract.py`,
-  re-translate the changed blocks in both `tr/` folders, `build.py` for `cs` and `sk`,
-  `verify.py`, commit, then drive-push all three keys. A translation that lags behind the
-  English notebook shows students different outputs than the videos.
+- **A change to an English notebook is not finished until both translations are refreshed**
+  (a re-execution included): `nbtr.py extract genai-in-python`, re-translate the changed blocks
+  in both `tr/` folders, `build` and `verify` for `cs` and `sk`, commit and push, then drive-push
+  all three keys. `nbtr.py status` shows what is behind; `/wrap-up` runs it. A translation that
+  lags behind shows students different outputs than the videos. Recipe:
+  `training-ops/translations/README.md`.
 
 ## Conventions that hold the course together
 
